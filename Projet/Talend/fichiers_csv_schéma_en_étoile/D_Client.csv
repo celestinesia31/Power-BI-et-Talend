@@ -1,0 +1,796 @@
+ID_client;Nom_du_client;Segment;Ville;Region;Pays;Zone_geographique
+AA-10360;Alexis Aubin;Entreprise;Harrogate;Angleterre;Royaume-Uni;Nord
+AA-10390;Alexandrie Aupry;Grand public;Saint-Ouen;Île-de-France;France;Centre
+AA-10450;Algernon Allaire;Grand public;Versailles;Île-de-France;France;Centre
+AA-10600;Amélie Aucoin;Entreprise;Amadora;Lisbonne;Portugal;Sud
+AA-10915;Arianne Aubin;Grand public;Cagliari;Sardaigne;Italie;Sud
+AA-11020;Arno Arsenault;Entreprise;Grasse;Provence-Alpes-Côte d'Azur;France;Centre
+AA-11065;Aristide Audet;Grand public;Dundee;Écosse;Royaume-Uni;Nord
+AA-11470;Avril Alexandre;Entreprise;Dudley;Angleterre;Royaume-Uni;Nord
+AB-10060;Adonia Bellemare;Petite et moyenne entreprise;Villeneuve-la-Garenne;Île-de-France;France;Centre
+AB-10150;Aimy Berthiaume;Grand public;San Fernando;Andalousie;Espagne;Sud
+AB-10495;Alice Blanchard;Entreprise;Guyancourt;Île-de-France;France;Centre
+AB-10570;Alphonsine Beaudry;Grand public;Ravenne;Émilie-Romagne;Italie;Sud
+AB-10585;Amarante Bonami;Grand public;Gand;Flandre-Orientale;Belgique;Centre
+AB-10675;André Bouchard;Grand public;Barcelone;Catalogne;Espagne;Sud
+AB-10735;Angélique Barrière;Grand public;Paderborn;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AB-10945;Armande Bourque;Grand public;Portsmouth;Angleterre;Royaume-Uni;Nord
+AB-11080;Artus Bernier;Grand public;Copenhague;Hovedstaden;Danemark;Nord
+AB-11335;Audric Binet;Petite et moyenne entreprise;Madrid;Madrid;Espagne;Sud
+AC-10075;Adonia Camus;Entreprise;Aprilia;Latium;Italie;Sud
+AC-10180;Aimé Chabot;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+AC-10255;Alain Casgrain;Petite et moyenne entreprise;Narbonne;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+AC-10615;Amira Chastain;Entreprise;Dundee;Écosse;Royaume-Uni;Nord
+AC-10765;Antoinette Croquetaigne;Petite et moyenne entreprise;Vienne;Vienne;Autriche;Centre
+AC-10825;Arthur Coupart;Entreprise;Messine;Sicile;Italie;Sud
+AC-10870;Armand Cailot;Grand public;Palerme;Sicile;Italie;Sud
+AC-11005;Arnaude Charette;Petite et moyenne entreprise;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+AC-11185;Aubin Cormier;Entreprise;Valence;Communauté Valencienne;Espagne;Sud
+AC-11245;Aubrey Caron;Entreprise;Saint-Sébastien;Pays Basque;Espagne;Sud
+AD-10510;Alice Dupuis;Grand public;Velletri;Latium;Italie;Sud
+AD-10780;Antonin Dutrieux;Entreprise;Copenhague;Hovedstaden;Danemark;Nord
+AD-10990;Arnaud Durepos;Entreprise;Pforzheim;Bade-Wurtemberg;Allemagne;Centre
+AD-11110;Astrid Doucet;Entreprise;Meyzieu;Auvergne-Rhône-Alpes;France;Centre
+AD-11260;Aubrey Dumont;Grand public;Hambourg;Hambourg;Allemagne;Centre
+AÉ-11170;Aubry Édouard;Petite et moyenne entreprise;Unna;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AE-11425;Aurélie Echeverri;Grand public;Barcelone;Catalogne;Espagne;Sud
+AF-10210;Alaïa Flamand;Grand public;Munich;Bavière;Allemagne;Centre
+AG-10165;Aimy Garnier;Grand public;Bournemouth;Angleterre;Royaume-Uni;Nord
+AG-10195;Aimée Gabriaux;Entreprise;Brest;Bretagne;France;Centre
+AG-10300;Albertine Garcia;Entreprise;Frontignan;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+AG-10690;Andrée Girard;Entreprise;Elda;Communauté Valencienne;Espagne;Sud
+AG-10750;Annette Gamelin;Grand public;Herten;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AG-10930;Arianne Garreau;Petite et moyenne entreprise;Hambourg;Hambourg;Allemagne;Centre
+AG-10960;Armande Guay;Grand public;Paris;Île-de-France;France;Centre
+AG-11125;Astrid Gour;Petite et moyenne entreprise;Ceuta;Ceuta;Espagne;Sud
+AH-10015;Adeline Houde;Grand public;Lille;Nord-Pas-de-Calais-Picardie;France;Centre
+AH-11035;Arno Hughes;Grand public;Gand;Flandre-Orientale;Belgique;Centre
+AL-10030;Adeline Louis;Entreprise;Strasbourg;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+AL-10120;Aglaé Lereau;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+AL-10405;Alexandrie Lanctot;Entreprise;Berlin;Berlin;Allemagne;Centre
+AL-10465;Algernon Laboissonnière;Grand public;Plymouth;Angleterre;Royaume-Uni;Nord
+AL-10480;Algernon Leblanc;Grand public;Le Plessis-Robinson;Île-de-France;France;Centre
+AL-10705;Andrée Lacaille;Grand public;Lorient;Bretagne;France;Centre
+AL-10720;Andrée Larivière;Petite et moyenne entreprise;Chelmsford;Angleterre;Royaume-Uni;Nord
+AL-10795;Apolline Lebel;Entreprise;Valence;Auvergne-Rhône-Alpes;France;Centre
+AL-10840;Arthur Leduc;Grand public;Marano di Napoli;Campanie;Italie;Sud
+AL-10885;Armand Laliberté;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+AL-11275;Aubrey Lajoie;Entreprise;Thiais;Île-de-France;France;Centre
+AL-11290;Aubrey Louineaux;Grand public;Cologne;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AL-11305;Aude Lajeunesse;Petite et moyenne entreprise;Carlisle;Angleterre;Royaume-Uni;Nord
+AL-11320;Audrey Louineaux;Grand public;Pontoise;Île-de-France;France;Centre
+AL-11350;Audric Laramée;Entreprise;Tallaght;Dublin;Irlande;Nord
+AL-11365;Auguste Langelier;Entreprise;Rotterdam;Hollande-Méridionale;Pays-Bas;Centre
+AL-11380;Auguste Louineaux;Entreprise;Velbert;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AL-11485;Avril Leroy;Petite et moyenne entreprise;Munster;Basse-Saxe;Allemagne;Centre
+AL-11515;Aymar Lagrange;Grand public;Cologne;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AM-10105;Agathe Michel;Grand public;Munster;Basse-Saxe;Allemagne;Centre
+AM-10225;Alaïa Michaud;Entreprise;Birmingham;Angleterre;Royaume-Uni;Nord
+AM-10330;Alexandra Mailly;Grand public;Naples;Campanie;Italie;Sud
+AM-10420;Alexandrie Marcheterre;Entreprise;Sant Boi de Llobregat;Catalogne;Espagne;Sud
+AM-10630;Amory Mousseau;Petite et moyenne entreprise;Cologne;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AM-10660;Ancelina Montminy;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+AM-11230;Aubrette Michel;Grand public;Schiedam;Hollande-Méridionale;Pays-Bas;Centre
+AM-11530;Azura Mothé;Petite et moyenne entreprise;Sheffield;Angleterre;Royaume-Uni;Nord
+AN-10135;Aglaé Noël;Petite et moyenne entreprise;Beauvais;Nord-Pas-de-Calais-Picardie;France;Centre
+AP-10045;Adélaïde Perreault;Entreprise;Leeds;Angleterre;Royaume-Uni;Nord
+AP-10240;Alaïa Perrault;Grand public;Paris;Île-de-France;France;Centre
+AP-10375;Alexis Pellerin;Grand public;Sesto San Giovanni;Lombardie;Italie;Sud
+AP-10435;Alexandrie Paimboeuf;Petite et moyenne entreprise;Séville;Andalousie;Espagne;Sud
+AP-10525;Alice Paquet;Entreprise;Bielefeld;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AP-10540;Aloïs Paradis;Grand public;Vernon;Normandie;France;Centre
+AP-10555;Aloïs Proulx;Entreprise;Ratingen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AP-10900;Armand Paquet;Grand public;Iserlohn;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AP-11140;Astrid Parenteau;Grand public;Krefeld;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AP-11440;Ava Poisson;Grand public;Colmar;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+AP-11500;Avril Primeau;Grand public;Aulnay-sous-Bois;Île-de-France;France;Centre
+AR-10270;Alain Rocher;Grand public;Chemnitz;Saxe;Allemagne;Centre
+AR-10345;Alexandra Robert;Entreprise;Vienne;Vienne;Autriche;Centre
+AR-10855;Arthur Rocheleau;Grand public;Dinslaken;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+AR-10975;Armande Reault;Entreprise;Saint-Priest;Auvergne-Rhône-Alpes;France;Centre
+AR-11095;Artus Renaud;Entreprise;Preston;Angleterre;Royaume-Uni;Nord
+AR-11200;Aubin Reault;Grand public;Dieppe;Normandie;France;Centre
+AR-11395;Auguste Rocher;Entreprise;Antony;Île-de-France;France;Centre
+AR-11410;Auguste Ruais;Grand public;Chester;Angleterre;Royaume-Uni;Nord
+AS-10315;Albertine Sauriol;Grand public;Manchester;Angleterre;Royaume-Uni;Nord
+AS-10810;Apolline Sarrazin;Entreprise;Chester;Angleterre;Royaume-Uni;Nord
+AT-10090;Adrien Turcotte;Grand public;Brême;Brême;Allemagne;Centre
+AT-10285;Alain Tourtet;Entreprise;Namur;Namur;Belgique;Centre
+AT-10645;Amory Thibodeau;Grand public;Milan;Lombardie;Italie;Sud
+AV-11050;Arnou Vernadeau;Entreprise;Amiens;Nord-Pas-de-Calais-Picardie;France;Centre
+AV-11155;Astrid Varieur;Grand public;Fontenay-aux-Roses;Île-de-France;France;Centre
+AV-11215;Aubin Voisine;Petite et moyenne entreprise;Villeneuve-sur-Lot;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+AV-11455;Ava Vaillancourt;Petite et moyenne entreprise;Salzbourg;Salzbourg;Autriche;Centre
+BA-11740;Bérangère Ayot;Grand public;Barry;Pays de Galles;Royaume-Uni;Nord
+BA-11800;Blanche Angélil;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+BB-11545;Barry Beauchesne;Entreprise;Reggio nell'Emilia;Émilie-Romagne;Italie;Sud
+BB-11635;Belinda Bordeaux;Grand public;Utrecht;Utrecht;Pays-Bas;Centre
+BB-11815;Blanche Benoit;Entreprise;Berlin;Berlin;Allemagne;Centre
+BB-11860;Brice Bois;Grand public;Dewsbury;Angleterre;Royaume-Uni;Nord
+BB-11890;Briec Bellemare;Grand public;Champigny-sur-Marne;Île-de-France;France;Centre
+BB-11935;Brigitte Bourgeau;Grand public;Vienne;Vienne;Autriche;Centre
+BB-12085;Byron Bazin;Entreprise;Muret;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+BC-11650;Belinda Couture;Entreprise;Huddinge;Stockholm;Suède;Nord
+BC-11875;Brice Croteau;Entreprise;Villemomble;Île-de-France;France;Centre
+BC-11995;Bruno Courtois;Grand public;Anvers;Anvers;Belgique;Centre
+BC-12070;Burrell Cailot;Petite et moyenne entreprise;Mantes-la-Jolie;Île-de-France;France;Centre
+BD-11590;Béatrice Denis;Entreprise;Saint-Germain-en-Laye;Île-de-France;France;Centre
+BD-12025;Burkett Duplanty;Grand public;Milan;Lombardie;Italie;Sud
+BF-11620;Belinda Frappier;Grand public;Rome;Latium;Italie;Sud
+BF-12010;Bruno Fortin;Grand public;Franconville;Île-de-France;France;Centre
+BG-11725;Benjamin Gabriaux;Grand public;Vienne;Vienne;Autriche;Centre
+BG-11785;Blanche Guimond;Grand public;Bochum;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+BG-12100;Byron Goguen;Petite et moyenne entreprise;Rome;Latium;Italie;Sud
+BJ-11770;Berthille Jardine;Grand public;Vienne;Vienne;Autriche;Centre
+BL-11560;Barry Lafontaine;Petite et moyenne entreprise;Vienne;Vienne;Autriche;Centre
+BL-11680;Bellamy Lacasse;Grand public;Birmingham;Angleterre;Royaume-Uni;Nord
+BL-11710;Beltane Lereau;Grand public;Bristol;Angleterre;Royaume-Uni;Nord
+BL-11830;Blanca Lalonde;Entreprise;La Haye;Hollande-Méridionale;Pays-Bas;Centre
+BL-11845;Blondelle Lépicier;Entreprise;Munich;Bavière;Allemagne;Centre
+BL-11905;Briec Larivière;Petite et moyenne entreprise;Glasgow;Écosse;Royaume-Uni;Nord
+BL-11920;Briec Lévesque;Grand public;Saint-Malo;Bretagne;France;Centre
+BL-12040;Burkett Lereau;Petite et moyenne entreprise;Dublin;Dublin;Irlande;Nord
+BP-11665;Belinda Potvin;Grand public;Sant Boi de Llobregat;Catalogne;Espagne;Sud
+BP-11950;Brigitte Parenteau;Grand public;Frederiksberg;Hovedstaden;Danemark;Nord
+BP-11980;Brunella Paimboeuf;Grand public;Tours;Centre-Val de Loire;France;Centre
+BR-11575;Barthélémy Rochon;Entreprise;Montpellier;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+BR-11695;Belle Robert;Entreprise;Spijkenisse;Hollande-Méridionale;Pays-Bas;Centre
+BR-11965;Bruce Rochefort;Entreprise;Gênes;Ligurie;Italie;Sud
+BR-12055;Burnell Ricard;Petite et moyenne entreprise;Barcelone;Catalogne;Espagne;Sud
+BS-11755;Bernadette Sorel;Grand public;Mougins;Provence-Alpes-Côte d'Azur;France;Centre
+BV-11605;Béatrice Vadnais;Grand public;Grenade;Andalousie;Espagne;Sud
+CA-12325;Catherine Achin;Petite et moyenne entreprise;Arnsberg;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CA-12895;Clarice Artois;Grand public;Vincennes;Île-de-France;France;Centre
+CA-13135;Coryne Adler;Grand public;Helsingborg;Skåne;Suède;Nord
+CB-12220;Carole Brousse;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+CB-12235;Caroline Busque;Grand public;Cologne;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CB-12265;Carol Busson;Grand public;Littlehampton;Angleterre;Royaume-Uni;Nord
+CB-12340;Catherine Bériault;Entreprise;Lyon;Auvergne-Rhône-Alpes;France;Centre
+CB-12535;Charles Bisson;Entreprise;Édimbourg;Écosse;Royaume-Uni;Nord
+CB-12610;Charlotte Benoit;Entreprise;Recklinghausen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CB-12880;Claire Barrientos;Entreprise;Cassel;Hesse;Allemagne;Centre
+CB-12925;Clémence Busque;Grand public;Castrop-Rauxel;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CB-12985;Constance Bonneville;Grand public;Lippstadt;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CB-13000;Constance Brisebois;Grand public;Solingen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CB-13150;Curtis Beaulieu;Entreprise;Berlin;Berlin;Allemagne;Centre
+CC-12115;Camille Cloutier;Grand public;Sienne;Toscane;Italie;Sud
+CC-12205;Carine Cyr;Grand public;Great Yarmouth;Angleterre;Royaume-Uni;Nord
+CC-12370;Cécile Chatigny;Grand public;Aulnay-sous-Bois;Île-de-France;France;Centre
+CC-12385;Céline Charbonneau;Grand public;Porto;Porto;Portugal;Sud
+CC-12430;Cendrine Cantin;Petite et moyenne entreprise;Livry-Gargan;Île-de-France;France;Centre
+CC-12595;Charlot Cyr;Grand public;Dresde;Saxe;Allemagne;Centre
+CD-12640;Charmille Dufresne;Grand public;Mansfield;Angleterre;Royaume-Uni;Nord
+CD-12730;Christelle DeGrasse;Grand public;Harrow;Angleterre;Royaume-Uni;Nord
+CD-12910;Clarice Dagenais;Petite et moyenne entreprise;Bradford;Angleterre;Royaume-Uni;Nord
+CD-12940;Clovis Davignon;Petite et moyenne entreprise;Grasse;Provence-Alpes-Côte d'Azur;France;Centre
+CF-12760;Christiane Fugère;Entreprise;Espoo;Uusimaa;Finlande;Nord
+CG-12445;Cendrine Gousse;Grand public;Courbevoie;Île-de-France;France;Centre
+CG-12460;Chanelle Galarneau;Grand public;Venise;Vénétie;Italie;Sud
+CG-12550;Charline Goguen;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+CG-12715;Christabel Givry;Entreprise;Kerpen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CG-12775;Christiane Gosselin;Grand public;Noisy-le-Sec;Île-de-France;France;Centre
+CG-13030;Corinne Gour;Petite et moyenne entreprise;Rotterdam;Hollande-Méridionale;Pays-Bas;Centre
+CH-12505;Charles Hughes;Grand public;Clermont-Ferrand;Auvergne-Rhône-Alpes;France;Centre
+CH-12655;Charmille Hervé;Petite et moyenne entreprise;Stockholm;Stockholm;Suède;Nord
+CH-12835;Cindy Huppé;Entreprise;Sønderborg;Danemark-du-Sud;Danemark;Nord
+CH-12955;Colette Hachée;Entreprise;Anvers;Anvers;Belgique;Centre
+CL-12145;Capucine Lauzier;Grand public;Sandnes;Rogaland;Norvège;Nord
+CL-12175;Caresse Legault;Entreprise;Séville;Andalousie;Espagne;Sud
+CL-12355;Catherine Lajoie;Grand public;Ingolstadt;Bavière;Allemagne;Centre
+CL-12400;Céline Laforge;Petite et moyenne entreprise;Bielefeld;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+CL-12520;Charles LeBatelier;Grand public;Poole;Angleterre;Royaume-Uni;Nord
+CL-12565;Charline Lajoie;Grand public;Madrid;Madrid;Espagne;Sud
+CL-12625;Charlotte Louis;Petite et moyenne entreprise;Cagliari;Sardaigne;Italie;Sud
+CL-12685;Cher Lagacé;Grand public;Slough;Angleterre;Royaume-Uni;Nord
+CL-12700;Cher Longpré;Petite et moyenne entreprise;Laval;Pays de la Loire;France;Centre
+CL-12805;Christine LaCaille;Entreprise;Stourbridge;Angleterre;Royaume-Uni;Nord
+CL-12850;Cindy Louis;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+CL-13045;Corinne Landry;Entreprise;Sittard;Limbourg;Pays-Bas;Centre
+CL-13060;Corinne Lépicier;Grand public;Villiers-le-Bel;Île-de-France;France;Centre
+CM-12280;Carol Martin;Grand public;Limoges;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+CM-12670;Cheney Mailhot;Grand public;Florence;Toscane;Italie;Sud
+CM-12745;Christelle Michel;Entreprise;Alphen aan den Rijn;Hollande-Méridionale;Pays-Bas;Centre
+CM-12790;Christian Monrency;Petite et moyenne entreprise;Rome;Latium;Italie;Sud
+CM-12865;Cindy Moquin;Grand public;Bordeaux;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+CM-12970;Come Mainville;Entreprise;Saint-Louis;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+CM-13015;Corette Marcoux;Grand public;Hambourg;Hambourg;Allemagne;Centre
+CN-12190;Caresse Norbert;Grand public;Mulhouse;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+CP-12250;Caroline Paré;Entreprise;Stoke-on-Trent;Angleterre;Royaume-Uni;Nord
+CP-12475;Chanelle Pariseau;Grand public;Édimbourg;Écosse;Royaume-Uni;Nord
+CP-12490;Chantal Pelletier;Entreprise;Castellammare di Stabia;Campanie;Italie;Sud
+CP-12820;Christophe Plaisance;Petite et moyenne entreprise;Clamart;Île-de-France;France;Centre
+CP-13075;Corinne Patry;Entreprise;Bologne;Émilie-Romagne;Italie;Sud
+CP-13090;Corinne Poisson;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+CQ-12130;Campanule Quenneville;Grand public;Stevenage;Angleterre;Royaume-Uni;Nord
+CR-12295;Carol Robert;Grand public;Poole;Angleterre;Royaume-Uni;Nord
+CR-12310;Carol Rochefort;Entreprise;Menton;Provence-Alpes-Côte d'Azur;France;Centre
+CR-13105;Coryne Rouze;Entreprise;Raguse;Sicile;Italie;Sud
+CS-12415;Céline Saindon;Grand public;Firminy;Auvergne-Rhône-Alpes;France;Centre
+CS-13120;Coryne St-Jacques;Entreprise;Berlin;Berlin;Allemagne;Centre
+CT-12160;Capucine Trudeau;Grand public;Hasselt;Limbourg;Belgique;Centre
+CT-12580;Charline Tollmache;Petite et moyenne entreprise;Édimbourg;Écosse;Royaume-Uni;Nord
+DA-13285;David Arcouet;Grand public;Aubervilliers;Île-de-France;France;Centre
+DA-13525;Dominique Ayot;Entreprise;Saint-Herblain;Pays de la Loire;France;Centre
+DB-13195;Damiane Benoit;Entreprise;Bar-le-Duc;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+DB-13225;Danielle Bourdette;Entreprise;Vitoria;Pays Basque;Espagne;Sud
+DB-13300;David Brunelle;Entreprise;La Haye;Hollande-Méridionale;Pays-Bas;Centre
+DB-13315;Delphine Bonami;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+DB-13390;Dexter Baril;Petite et moyenne entreprise;Hambourg;Hambourg;Allemagne;Centre
+DB-13435;Diane Beaudouin;Grand public;Wiesbaden;Hesse;Allemagne;Centre
+DB-13450;Diane Bourget;Petite et moyenne entreprise;Toulouse;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+DB-13540;Dominique Barrientos;Grand public;Madrid;Madrid;Espagne;Sud
+DC-13405;Dexter Collin;Grand public;Moers;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+DC-13465;Diane Charlesbois;Grand public;Bénévent;Campanie;Italie;Sud
+DC-13510;Dino Coupart;Entreprise;Grenade;Andalousie;Espagne;Sud
+DC-13600;Donatien Côté;Entreprise;Hastings;Angleterre;Royaume-Uni;Nord
+DC-13645;Dorine Cousteau;Grand public;Wuppertal;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+DD-13210;Daniel Dionne;Grand public;Colchester;Angleterre;Royaume-Uni;Nord
+Dd-13375;Désiré de Brisay;Grand public;Muret;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+DD-13615;Donatien Du Trieux;Grand public;Bergisch Gladbach;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+DF-13255;Davina Francoeur;Petite et moyenne entreprise;Brême;Brême;Allemagne;Centre
+DG-13345;Denis Giguère;Entreprise;Turin;Piémont;Italie;Sud
+DG-13555;Dominique Gaillard;Entreprise;Hambourg;Hambourg;Allemagne;Centre
+DG-13630;Donatien Gaudreau;Grand public;Digne-les-Bains;Provence-Alpes-Côte d'Azur;France;Centre
+DH-13660;Dorothée Hachée;Grand public;Loughborough;Angleterre;Royaume-Uni;Nord
+DL-13180;Dalila Lavoie;Entreprise;Londres;Angleterre;Royaume-Uni;Nord
+DL-13330;Delphine Loiselle;Grand public;Berlin;Berlin;Allemagne;Centre
+DL-13360;Denis Labbé;Petite et moyenne entreprise;Gradignan;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+DL-13480;Didiane Leroux;Petite et moyenne entreprise;Stoke-on-Trent;Angleterre;Royaume-Uni;Nord
+DL-13570;Dounia Leclerc;Grand public;Turin;Piémont;Italie;Sud
+DL-13690;Dryss Lavallée;Grand public;Molfetta;Pouilles;Italie;Sud
+DM-13165;Daisy Migneault;Grand public;Rimini;Émilie-Romagne;Italie;Sud
+DN-13270;Davina Naudeau;Petite et moyenne entreprise;Barcelone;Catalogne;Espagne;Sud
+DQ-13420;Dexter Quenneville;Entreprise;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+DR-13240;Danielle Renaud;Petite et moyenne entreprise;Rome;Latium;Italie;Sud
+DR-13585;Dounia Rodrigue;Entreprise;Saint-Ouen;Île-de-France;France;Centre
+DT-13495;Diego Truchon;Entreprise;Brescia;Lombardie;Italie;Sud
+DT-13675;Dorothée Turgeon;Petite et moyenne entreprise;Stoke-on-Trent;Angleterre;Royaume-Uni;Nord
+DT-13705;Durand Thériault;Entreprise;Ludwigshafen;Rhénanie-Palatinat;Allemagne;Centre
+EB-13765;Eliott Bazinet;Entreprise;Stockholm;Stockholm;Suède;Nord
+ÉB-13795;Élodie Bellemare;Petite et moyenne entreprise;Caen;Normandie;France;Centre
+ÉB-13825;Éloïse Briard;Entreprise;Kingswood;Angleterre;Royaume-Uni;Nord
+EC-13780;Eliott Chalifour;Grand public;Dijon;Bourgogne-Franche-Comté;France;Centre
+ÉC-13810;Élodie Caron;Entreprise;Madrid;Madrid;Espagne;Sud
+ÉC-13870;Émilie Chabot;Grand public;Berlin;Berlin;Allemagne;Centre
+ÉC-13930;Éric Chicoine;Grand public;Perpignan;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+ÉC-13975;Étiamble Chicoine;Entreprise;Swansea;Pays de Galles;Royaume-Uni;Nord
+EC-14035;Eugenia Cotuand;Entreprise;Albacete;Castille-La Manche;Espagne;Sud
+EC-14065;Eulalie Clavet;Grand public;Molina de Segura;Murcie;Espagne;Sud
+ÉD-13840;Éloïse Deschênes;Entreprise;West Bromwich;Angleterre;Royaume-Uni;Nord
+ÉD-13990;Étiamble Despins;Grand public;Suresnes;Île-de-France;France;Centre
+ED-14080;Eulalie Desnoyer;Entreprise;Erftstadt;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+EF-14050;Eugenia Foucault;Grand public;Poole;Angleterre;Royaume-Uni;Nord
+ÉG-13855;Éloïse Généreux;Entreprise;Torquay;Angleterre;Royaume-Uni;Nord
+EG-13945;Estelle Guernon;Grand public;Gênes;Ligurie;Italie;Sud
+ÉG-14095;Évrard Gendron;Entreprise;Schweinfurt;Bavière;Allemagne;Centre
+ÉJ-13750;Églantine Jolicoeur;Entreprise;Mulhouse;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+ÉL-13720;Édith Lapierre;Grand public;Stavanger;Rogaland;Norvège;Nord
+EL-14005;Eugène Larocque;Petite et moyenne entreprise;Sheffield;Angleterre;Royaume-Uni;Nord
+ÉM-13885;Émilie Mailly;Petite et moyenne entreprise;Montfermeil;Île-de-France;France;Centre
+ÉM-13960;Étienne Mathieu;Grand public;Washington;Angleterre;Royaume-Uni;Nord
+EN-14020;Eugène Nadeau;Grand public;Bielefeld;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+EP-13900;Emmanuel Paradis;Grand public;Woking;Angleterre;Royaume-Uni;Nord
+EP-13915;Emmanuel Pouchard;Grand public;Leipzig;Saxe;Allemagne;Centre
+ÉR-13735;Édouard René;Petite et moyenne entreprise;Vitoria;Pays Basque;Espagne;Sud
+ÉV-14110;Évrard Villeneuve;Grand public;Hambourg;Hambourg;Allemagne;Centre
+FA-14230;Faye Auberjonois;Entreprise;Apeldoorn;Gueldre;Pays-Bas;Centre
+FA-14560;Francis Audibert;Entreprise;Houilles;Île-de-France;France;Centre
+FA-18310;Francois Ajenstat;Petite et moyenne entreprise;Leeuwarden;Frise;Pays-Bas;Centre
+FB-14215;Faustine Busson;Entreprise;Cannes;Provence-Alpes-Côte d'Azur;France;Centre
+FB-14245;Faye Barrientos;Petite et moyenne entreprise;Manchester;Angleterre;Royaume-Uni;Nord
+FB-14305;Félicien Brault;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+FB-14350;Ferréol Bellefeuille;Grand public;Pantin;Île-de-France;France;Centre
+FB-14440;Fleur Bisson;Grand public;Vienne;Vienne;Autriche;Centre
+FB-14665;Faustine Beaulé;Grand public;Modène;Émilie-Romagne;Italie;Sud
+FC-14395;Florent Clavette;Entreprise;Wetzlar;Hesse;Allemagne;Centre
+FC-14455;Fleur CinqMars;Petite et moyenne entreprise;Valence;Communauté Valencienne;Espagne;Sud
+FC-14545;France Chenard;Entreprise;Martigues;Provence-Alpes-Côte d'Azur;France;Centre
+FC-14605;Françoise Compagnon;Grand public;Coulommiers;Île-de-France;France;Centre
+FD-14125;Fabienne Desaulniers;Petite et moyenne entreprise;Günzburg;Bavière;Allemagne;Centre
+FD-14410;Florent Deschênes;Petite et moyenne entreprise;Paris;Île-de-France;France;Centre
+Fd-14470;Fleur de Chateaub;Grand public;Domont;Île-de-France;France;Centre
+FD-14485;Fleur Deschamps;Entreprise;Portsmouth;Angleterre;Royaume-Uni;Nord
+FD-14515;Florianne Duffet;Grand public;Frontignan;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+FE-14260;Faye Echeverri;Petite et moyenne entreprise;Bordeaux;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+FF-14425;Florent Favreau;Grand public;Saint-Cloud;Île-de-France;France;Centre
+FF-14500;Fleurette Fortier;Grand public;Kotka;Kymenlaakso;Finlande;Nord
+FG-14185;Fallon Grenier;Grand public;Luton;Angleterre;Royaume-Uni;Nord
+FG-14290;Félicité Gauthier;Petite et moyenne entreprise;Fribourg-en-Brisgau;Bade-Wurtemberg;Allemagne;Centre
+FG-14320;Félicienne Garreau;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+FG-14380;Firmin Gamache;Grand public;Stoke-on-Trent;Angleterre;Royaume-Uni;Nord
+FG-14530;Florence Goudreau;Entreprise;La Crau;Provence-Alpes-Côte d'Azur;France;Centre
+FG-14575;Francis Guédry;Grand public;La Haye;Hollande-Méridionale;Pays-Bas;Centre
+FH-14170;Fabrice Henrichon;Grand public;Milan;Lombardie;Italie;Sud
+FH-14335;Ferdinand Houde;Entreprise;Bezons;Île-de-France;France;Centre
+FL-14140;Fabienne Leblanc;Petite et moyenne entreprise;Bottrop;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+FL-14275;Faye Lavallée;Entreprise;Bruges;Flandre-Occidentale;Belgique;Centre
+FL-14650;Fulbert Lamontagne;Entreprise;Offenbach;Hesse;Allemagne;Centre
+FM-14200;Fallon Mercier;Petite et moyenne entreprise;Rugby;Angleterre;Royaume-Uni;Nord
+FM-14365;Fiacre Marcil;Entreprise;Tremblay-en-France;Île-de-France;France;Centre
+FQ-14635;Frédérique Querry;Entreprise;Salamanque;Castille-et-León;Espagne;Sud
+FR-14155;Fabienne Rancourt;Grand public;Dresde;Saxe;Allemagne;Centre
+FR-14590;Franck Rousseau;Entreprise;Essen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+FV-14620;Frédéric Villeneuve;Entreprise;Gloucester;Angleterre;Royaume-Uni;Nord
+GA-14770;Gaétane Avare;Petite et moyenne entreprise;Bordeaux;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+GA-14830;Ganelon Abril;Entreprise;Manchester;Angleterre;Royaume-Uni;Nord
+GA-15100;Guenièvre Aubin;Grand public;Nacka;Stockholm;Suède;Nord
+GB-14740;Gaetan Bailby;Entreprise;Burnley;Angleterre;Royaume-Uni;Nord
+GB-14785;Gaétane Beauchamps;Petite et moyenne entreprise;Schwerin;Mecklembourg-Poméranie;Allemagne;Centre
+GC-14725;Gabrielle Chouinard;Grand public;Rome;Latium;Italie;Sud
+GC-14905;Gaspard Chauvet;Grand public;Barcelone;Catalogne;Espagne;Sud
+GC-14935;Gaston Cloutier;Entreprise;Rome;Latium;Italie;Sud
+GC-14950;Gaston Coupart;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+GC-15115;Georges Course;Grand public;Gothembourg;Västra Götaland;Suède;Nord
+GC-15175;Germaine Collin;Petite et moyenne entreprise;Drancy;Île-de-France;France;Centre
+GC-15190;Gilbert Chenard;Grand public;Hanovre;Basse-Saxe;Allemagne;Centre
+GC-15340;Guillaume Charpentier;Grand public;Aix-la-Chapelle;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+GC-15355;Guillaume Coulombe;Grand public;Trapani;Sicile;Italie;Sud
+GC-15385;Gustave Chaloux;Grand public;Alcobendas;Madrid;Espagne;Sud
+GD-14890;Gary Dupéré;Entreprise;Stafford;Angleterre;Royaume-Uni;Nord
+GD-14920;Gaspard DeGrasse;Grand public;Ulm;Bade-Wurtemberg;Allemagne;Centre
+GD-14965;Gaston De La Vergne;Entreprise;Santander;Cantabrie;Espagne;Sud
+GD-15055;Geneviève Devost;Grand public;Alicante;Communauté Valencienne;Espagne;Sud
+GF-14845;Ganelon Fongemie;Grand public;Manresa;Catalogne;Espagne;Sud
+GF-15070;Geneviève Fontaine;Grand public;Nuremberg;Bavière;Allemagne;Centre
+GG-14680;Gabriel Giguère;Grand public;Dordrecht;Hollande-Méridionale;Pays-Bas;Centre
+GG-15250;Graziella Grignon;Grand public;Parme;Émilie-Romagne;Italie;Sud
+GG-15295;Gregory Gousse;Grand public;Fontenay-aux-Roses;Île-de-France;France;Centre
+GH-15010;Gay Huppé;Entreprise;Villingen-Schwenningen;Bade-Wurtemberg;Allemagne;Centre
+GJ-15265;Grace Jodion;Entreprise;Échirolles;Auvergne-Rhône-Alpes;France;Centre
+GJ-15370;Guillaume Jodoin;Grand public;Hambourg;Hambourg;Allemagne;Centre
+GL-14755;Gaétan Louineaux;Grand public;Césène;Émilie-Romagne;Italie;Sud
+GL-14800;Galatée LaGarde;Entreprise;Anvers;Anvers;Belgique;Centre
+GL-14875;Garance Labelle;Petite et moyenne entreprise;Nacka;Stockholm;Suède;Nord
+GL-14980;Gaston Leduc;Grand public;Maidenhead;Angleterre;Royaume-Uni;Nord
+GL-15085;Geneviève Lamare;Grand public;Santander;Cantabrie;Espagne;Sud
+GL-15205;Gill Labrecque;Grand public;Avignon;Provence-Alpes-Côte d'Azur;France;Centre
+GL-15220;Gill Louis;Entreprise;Lille;Nord-Pas-de-Calais-Picardie;France;Centre
+GL-15280;Grégoire Lafond;Grand public;Northampton;Angleterre;Royaume-Uni;Nord
+GL-15310;Guillemine LaGarde;Entreprise;Wattrelos;Nord-Pas-de-Calais-Picardie;France;Centre
+GL-15400;Gustave Lizotte;Entreprise;Saint-Genis-Laval;Auvergne-Rhône-Alpes;France;Centre
+GM-15130;Georgette Ménard;Grand public;Milan;Lombardie;Italie;Sud
+GM-15145;Georgette Moquin;Entreprise;Manchester;Angleterre;Royaume-Uni;Nord
+GM-15325;Guérin Mainville;Entreprise;Gera;Thuringe;Allemagne;Centre
+GP-15160;Gérard Parrot;Grand public;Widnes;Angleterre;Royaume-Uni;Nord
+GR-14995;Gaston Rochon;Grand public;Paris;Île-de-France;France;Centre
+GR-15025;Gemma Royer;Grand public;Rome;Latium;Italie;Sud
+GS-14695;Gabriel Sabourin;Entreprise;Hanovre;Basse-Saxe;Allemagne;Centre
+GS-14710;Gabriel Souplet;Grand public;Barcelone;Catalogne;Espagne;Sud
+GS-15040;Gemma Séguin;Grand public;Derby;Angleterre;Royaume-Uni;Nord
+GS-15415;Guy St-Pierre;Grand public;Maubeuge;Nord-Pas-de-Calais-Picardie;France;Centre
+GT-14860;Ganelon Turgeon;Entreprise;Gand;Flandre-Orientale;Belgique;Centre
+GV-14815;Gallia Vertefeuille;Petite et moyenne entreprise;Wigan;Angleterre;Royaume-Uni;Nord
+HA-15430;Halanisse Aubé;Grand public;Montesson;Île-de-France;France;Centre
+HA-15730;Hughes Aubin;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+HB-15475;Hamilton Boivin;Grand public;Dundee;Écosse;Royaume-Uni;Nord
+HB-15490;Hamilton Bordeleau;Grand public;Vienne;Vienne;Autriche;Centre
+HB-15550;Harriette Blais;Petite et moyenne entreprise;Vallauris;Provence-Alpes-Côte d'Azur;France;Centre
+HB-15580;Hedvige Bourque;Grand public;Fareham;Angleterre;Royaume-Uni;Nord
+HB-15640;Horthense Bonsaint;Petite et moyenne entreprise;Lille;Nord-Pas-de-Calais-Picardie;France;Centre
+HB-15670;Honoré Bergeron;Grand public;Menden;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+HD-15520;Hardouin Desforges;Grand public;Dortmund;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+HD-15565;Harriette Duhamel;Grand public;Milan;Lombardie;Italie;Sud
+HF-15715;Hortense Fongemie;Grand public;Viroflay;Île-de-France;France;Centre
+HG-15505;Harold Guay;Grand public;Vigo;Galice;Espagne;Sud
+HG-15685;Honoré Gauvin;Entreprise;Worcester;Angleterre;Royaume-Uni;Nord
+HL-15535;Hardouin LeBatelier;Grand public;Arles;Provence-Alpes-Côte d'Azur;France;Centre
+HM-15445;Halanisse Marceau;Grand public;Oldham;Angleterre;Royaume-Uni;Nord
+HM-15595;Hedvige Moreau;Entreprise;Forbach;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+HM-15625;Henry Mazuret;Grand public;Avignon;Provence-Alpes-Côte d'Azur;France;Centre
+HM-15700;Honoré Margand;Grand public;Dublin;Dublin;Irlande;Nord
+HP-15610;Henri Plante;Entreprise;Lyon;Auvergne-Rhône-Alpes;France;Centre
+HP-15745;Hughes Patenaude;Grand public;Neubrandenbourg;Mecklembourg-Poméranie;Allemagne;Centre
+HP-15760;Hughes Primeau;Petite et moyenne entreprise;Carcassonne;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+HR-15655;Horthense Rodrigue;Entreprise;Lincoln;Angleterre;Royaume-Uni;Nord
+HT-15460;Halanisse Trépanier;Entreprise;Londres;Angleterre;Royaume-Uni;Nord
+IG-15775;Ignace Garceau;Grand public;Pau;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+IL-15790;Ignace Lagueux;Grand public;Turku;Finland Proper;Finlande;Nord
+IR-15820;Isabelle Rouze;Grand public;El Ejido;Andalousie;Espagne;Sud
+IS-15835;Iva Sabourin;Grand public;Messine;Sicile;Italie;Sud
+IT-15805;Ignace Therrien;Entreprise;Metz;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+JA-16030;Jeanne Arsenault;Grand public;Le Mans;Pays de la Loire;France;Centre
+JA-16210;Julie Angélil;Entreprise;Paris;Île-de-France;France;Centre
+JB-15865;Jasmine Binet;Grand public;Gennevilliers;Île-de-France;France;Centre
+JB-16000;Jeanette Busson;Grand public;Saint-Priest;Auvergne-Rhône-Alpes;France;Centre
+JB-16120;Jasper Brunault;Petite et moyenne entreprise;Augsbourg;Bavière;Allemagne;Centre
+JC-15940;Jay Cliche;Petite et moyenne entreprise;Hambourg;Hambourg;Allemagne;Centre
+JC-15985;Jean Chauvin;Grand public;Xérès;Andalousie;Espagne;Sud
+JC-16075;Jeoffroi Clément;Grand public;Paris;Île-de-France;France;Centre
+JC-16270;Juliette Caouette;Grand public;Rennes;Bretagne;France;Centre
+JD-16240;Julienne Duperré;Entreprise;Sheffield;Angleterre;Royaume-Uni;Nord
+JG-16045;Jeanne Grimard;Petite et moyenne entreprise;Gênes;Ligurie;Italie;Sud
+JL-15850;Jacqueline LaCaille;Grand public;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+JL-15880;Jasmine Laprise;Grand public;Nanterre;Île-de-France;France;Centre
+JL-15925;Javier Lavallée;Grand public;Trèves;Rhénanie-Palatinat;Allemagne;Centre
+JL-16015;Jeanette Lagrange;Grand public;Glasgow;Écosse;Royaume-Uni;Nord
+JL-16090;Jérôme Lanctot;Grand public;Upsal;Uppsala;Suède;Nord
+JM-15895;Jasmine Marcoux;Entreprise;Oosterhout;Brabant-Septentrional;Pays-Bas;Centre
+JM-15910;Jacques Morin;Grand public;Hanovre;Basse-Saxe;Allemagne;Centre
+JM-16060;Jeanne Mercure;Grand public;Magdebourg;Saxe-Anhalt;Allemagne;Centre
+JM-16135;Jasper Montminy;Petite et moyenne entreprise;Cannes;Provence-Alpes-Côte d'Azur;France;Centre
+JM-16165;Josette Mercure;Entreprise;Sandnes;Rogaland;Norvège;Nord
+JM-16195;Jules Marleau;Grand public;Porto;Porto;Portugal;Sud
+JM-16285;Juliette Mailloux;Petite et moyenne entreprise;Lowestoft;Angleterre;Royaume-Uni;Nord
+JP-15955;Jay Plaisance;Grand public;Annecy;Auvergne-Rhône-Alpes;France;Centre
+JP-16105;Jérôme Panetier;Entreprise;Namur;Namur;Belgique;Centre
+JP-16255;Julienne Pelchat;Entreprise;Schiedam;Hollande-Méridionale;Pays-Bas;Centre
+JR-16180;Josette Richard;Grand public;Naples;Campanie;Italie;Sud
+JS-16225;Julie Savard;Entreprise;High Wycombe;Angleterre;Royaume-Uni;Nord
+JT-15970;Jay Turcotte;Grand public;Genève;Genève;Suisse;Centre
+JV-16150;Jasper Veronneau;Entreprise;Nuremberg;Bavière;Allemagne;Centre
+KC-16300;Karel Cyr;Entreprise;Magdebourg;Saxe-Anhalt;Allemagne;Centre
+KC-16330;Karlotta Chauvin;Entreprise;Rome;Latium;Italie;Sud
+KE-16345;Karlotta Echeverri;Grand public;Iéna;Thuringe;Allemagne;Centre
+KL-16375;Kléber Latourelle;Petite et moyenne entreprise;Mayence;Rhénanie-Palatinat;Allemagne;Centre
+KR-16360;Karlotta Ruel;Grand public;Enschede;Overijssel;Pays-Bas;Centre
+KT-16315;Kari Thériault;Grand public;Gênes;Ligurie;Italie;Sud
+LA-16435;Laurence Auger;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+LB-16540;Leroy Bédard;Grand public;Strasbourg;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+LB-16555;Leroy Bélanger;Entreprise;Paris;Île-de-France;France;Centre
+LB-16585;Léviana Bergeron;Entreprise;Munich;Bavière;Allemagne;Centre
+LB-16600;Liane Beaudry;Entreprise;Stavanger;Rogaland;Norvège;Nord
+LB-16645;Lorie Barrientos;Grand public;Barcelone;Catalogne;Espagne;Sud
+LB-16660;Lorie Benoit;Grand public;Neu-Ulm;Bavière;Allemagne;Centre
+LB-16780;Lydia Bordeleau;Entreprise;Nice;Provence-Alpes-Côte d'Azur;France;Centre
+LB-16900;Lunaire Babin;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+LC-16405;Landry Corbeil;Petite et moyenne entreprise;Villeneuve-sur-Lot;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+LC-16450;Laurence Chartré;Entreprise;Rimini;Émilie-Romagne;Italie;Sud
+LC-16495;Laurette Corbin;Entreprise;Mons-en-Baroeul;Nord-Pas-de-Calais-Picardie;France;Centre
+LC-16615;Liane Carignan;Entreprise;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+LC-16870;Lucille Corbin;Grand public;Vitry-sur-Seine;Île-de-France;France;Centre
+LC-16915;Lunaire Charron;Grand public;Seraing;Liège;Belgique;Centre
+LD-16525;Léone Desnoyer;Grand public;Sarcelles;Île-de-France;France;Centre
+LD-16750;Lydie Durand;Grand public;Anvers;Anvers;Belgique;Centre
+LD-16810;Lucas Dastous;Grand public;Novare;Piémont;Italie;Sud
+LD-16885;Lucille Desilets;Grand public;Vigneux-sur-Seine;Île-de-France;France;Centre
+LG-16465;Laurence Gervais;Grand public;Barcelone;Catalogne;Espagne;Sud
+LG-16675;Lorraine Généreux;Entreprise;Celle;Basse-Saxe;Allemagne;Centre
+LG-16795;Lydia Gervais;Petite et moyenne entreprise;Milan;Lombardie;Italie;Sud
+LG-16825;Lucas Grignon;Entreprise;Schiltigheim;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+LL-16630;Liane Labrie;Entreprise;Beaune;Bourgogne-Franche-Comté;France;Centre
+LL-16690;Lothaire Lampron;Entreprise;Chilly-Mazarin;Île-de-France;France;Centre
+LL-16705;Louis Labonté;Petite et moyenne entreprise;Saint-Avold;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+LL-16720;Louise Larivière;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+LM-16765;Lyane Metivier;Grand public;San Fernando;Andalousie;Espagne;Sud
+LP-16390;Lancelot Petit;Entreprise;Valence;Communauté Valencienne;Espagne;Sud
+LP-16735;Louise Paiement;Grand public;Moncalieri;Piémont;Italie;Sud
+LP-16840;Luce Paimboeuf;Grand public;Bourges;Centre-Val de Loire;France;Centre
+LP-16855;Luce Plourde;Entreprise;Vienne;Vienne;Autriche;Centre
+LR-16420;Langley Robert;Entreprise;Calais;Nord-Pas-de-Calais-Picardie;France;Centre
+LR-16480;Laurent Robitaille;Grand public;Munich;Bavière;Allemagne;Centre
+LR-16510;Laurette Ruest;Grand public;Ennigerloh;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+LR-16570;Leroy Ruel;Grand public;Wigan;Angleterre;Royaume-Uni;Nord
+MA-17290;Marlon Ayot;Petite et moyenne entreprise;Montargis;Centre-Val de Loire;France;Centre
+MA-17860;Miranda Asselin;Entreprise;Mâcon;Bourgogne-Franche-Comté;France;Centre
+MB-17065;Manon Bergeron;Grand public;Meudon;Île-de-France;France;Centre
+MB-17125;Marcelle Brousseau;Grand public;Essen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+MB-17500;Mason Bois;Grand public;Antibes;Provence-Alpes-Côte d'Azur;France;Centre
+MB-17560;Matilda Bernard;Petite et moyenne entreprise;Dortmund;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+MB-17680;Mélisande Boisvert;Petite et moyenne entreprise;Monza;Lombardie;Italie;Sud
+MB-17725;Mercedes Boucher;Grand public;Saint-Michel-sur-Orge;Île-de-France;France;Centre
+MB-17770;Meredith Beaujolie;Grand public;Xérès;Andalousie;Espagne;Sud
+MB-17815;Merlin Busque;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+MB-17890;Minie Beaupré;Petite et moyenne entreprise;La Haye;Hollande-Méridionale;Pays-Bas;Centre
+MB-17980;Morice Bouvier;Entreprise;Munster;Basse-Saxe;Allemagne;Centre
+MC-16930;Madeleine Chalifour;Entreprise;Estepona;Andalousie;Espagne;Sud
+MC-17005;Magnolia Caisse;Grand public;Capelle aan den IJssel;Hollande-Méridionale;Pays-Bas;Centre
+MC-17140;Marcelle Cadieux;Grand public;Catane;Sicile;Italie;Sud
+MC-17170;Marie Charron;Entreprise;Karlstad;Värmland;Suède;Nord
+MC-17515;Mason Cadieux;Entreprise;Bordeaux;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+MC-17530;Mason Charlesbois;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+MC-17605;Maureen Caouette;Entreprise;Munich;Bavière;Allemagne;Centre
+MC-17650;Mavise Chatigny;Petite et moyenne entreprise;Lunel;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+MC-17845;Milla Cartier;Grand public;Sarcelles;Île-de-France;France;Centre
+MC-17875;Miranda Chicoine;Petite et moyenne entreprise;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+MC-17950;Monique Clavet;Grand public;Madrid;Madrid;Espagne;Sud
+MD-16945;Madeleine Denis;Entreprise;Reims;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+MD-16960;Madeleine Desilets;Petite et moyenne entreprise;Amsterdam;Hollande-Septentrionale;Pays-Bas;Centre
+MD-17230;Mariette Desrosiers;Grand public;Leeuwarden;Frise;Pays-Bas;Centre
+MD-17260;Marjolaine De La Ronde;Grand public;Vlaardingen;Hollande-Méridionale;Pays-Bas;Centre
+MD-17620;Maurice Durand;Entreprise;Herford;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+MD-17710;Melville Dumont;Grand public;Birkenhead;Angleterre;Royaume-Uni;Nord
+MD-17740;Mercedes Desruisseaux;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+MD-17785;Meredith Douffet;Entreprise;Annonay;Auvergne-Rhône-Alpes;France;Centre
+MF-17185;Marie Fournier;Grand public;La Roche-sur-Yon;Pays de la Loire;France;Centre
+MF-17275;Marjolaine Fecteau;Grand public;Krefeld;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+MF-17305;Marlon Fecteau;Grand public;Bourges;Centre-Val de Loire;France;Centre
+MF-17920;Mirabelle Flamand;Grand public;Muret;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+MG-16975;Madeleine Grandpré;Petite et moyenne entreprise;Naples;Campanie;Italie;Sud
+MG-17035;Mallory Goudreau;Entreprise;Hambourg;Hambourg;Allemagne;Centre
+MG-17050;Mandy Gaudreau;Grand public;Mayence;Rhénanie-Palatinat;Allemagne;Centre
+MG-17080;Manville Gagné;Grand public;Valence;Communauté Valencienne;Espagne;Sud
+MG-17245;Mariette Guernon;Grand public;Walsall;Angleterre;Royaume-Uni;Nord
+MG-17455;Martine Grandbois;Grand public;Mayence;Rhénanie-Palatinat;Allemagne;Centre
+MG-17545;Mathilde Gabriaux;Petite et moyenne entreprise;Trèves;Rhénanie-Palatinat;Allemagne;Centre
+MG-17575;Matilda Garreau;Grand public;Limoges;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+MG-17665;Mavise Gareau;Entreprise;Caen;Normandie;France;Centre
+MG-17965;Monique Généreux;Entreprise;Cork;Cork;Irlande;Nord
+MH-17590;Matthieu Houle;Entreprise;Newcastle-upon-Tyne;Angleterre;Royaume-Uni;Nord
+MJ-17320;Marlon Josseaume;Petite et moyenne entreprise;Antony;Île-de-France;France;Centre
+MJ-17395;Martin Jomphe;Entreprise;Agen;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+MJ-17635;Maurice Josseaume;Entreprise;Montpellier;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+ML-17020;Malaurie Lachance;Grand public;Évry;Île-de-France;France;Centre
+ML-17200;Marie Lalonde;Entreprise;Deuil-la-Barre;Île-de-France;France;Centre
+ML-17350;Marius Létourneau;Grand public;Salzbourg;Salzbourg;Autriche;Centre
+ML-17410;Martin Lamontagne;Grand public;Cergy;Île-de-France;France;Centre
+ML-17425;Martin Lizotte;Entreprise;Wiesbaden;Hesse;Allemagne;Centre
+ML-17800;Merle Lereau;Petite et moyenne entreprise;Bielefeld;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+ML-17995;Morgane Laramée;Petite et moyenne entreprise;Karlsruhe;Bade-Wurtemberg;Allemagne;Centre
+MM-17155;Marguerite Margand;Grand public;Le Bouscat;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+MM-17335;Marlon Mireault;Petite et moyenne entreprise;Rome;Latium;Italie;Sud
+MM-17365;Maximin Mailhot;Grand public;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+MM-17485;Maryse Montminy;Grand public;Tourcoing;Nord-Pas-de-Calais-Picardie;France;Centre
+MM-17755;Mercedes Migneault;Petite et moyenne entreprise;Pertuis;Provence-Alpes-Côte d'Azur;France;Centre
+MM-17830;Methena Migneault;Grand public;Paris;Île-de-France;France;Centre
+MM-18010;Muse Marchesseault;Entreprise;Friedrichshafen;Bade-Wurtemberg;Allemagne;Centre
+MP-16990;Madeleine Pirouet;Entreprise;Turin;Piémont;Italie;Sud
+MP-17095;Manville Paradis;Grand public;Évry;Île-de-France;France;Centre
+MP-17440;Martin Petrie;Entreprise;Molina de Segura;Murcie;Espagne;Sud
+MP-17470;Martine Plourde;Petite et moyenne entreprise;Madrid;Madrid;Espagne;Sud
+MS-17110;Marcel Sevier;Grand public;Berlin;Berlin;Allemagne;Centre
+MS-17215;Marie Sacré;Grand public;Bolzano;Trentin-Haut-Adige;Italie;Sud
+MS-17905;Minie Salois;Entreprise;Vienne;Vienne;Autriche;Centre
+MT-17380;Marthe Thibodeau;Entreprise;Nancy;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+MT-17935;Mirabelle Trottier;Grand public;Sheffield;Angleterre;Royaume-Uni;Nord
+MV-17695;Mélodie Veronneau;Grand public;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+NC-18085;Néville Chicoine;Grand public;Chaumont;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+NC-18205;Noël Chauvet;Entreprise;Newcastle-upon-Tyne;Angleterre;Royaume-Uni;Nord
+NC-18280;Norbert Casgrain;Entreprise;Cognac;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+NF-18145;Nicolas Francoeur;Grand public;Luton;Angleterre;Royaume-Uni;Nord
+NG-18040;Natalie Gosselin;Entreprise;Getafe;Madrid;Espagne;Sud
+NG-18190;Nicolette Grondin;Grand public;Argentan;Normandie;France;Centre
+NH-18070;Nathalie Hachée;Petite et moyenne entreprise;Rotterdam;Hollande-Méridionale;Pays-Bas;Centre
+NH-18100;Nicholas Huard;Grand public;Rouen;Normandie;France;Centre
+NL-18175;Nicole Labrecque;Petite et moyenne entreprise;Les Mureaux;Île-de-France;France;Centre
+NL-18220;Noelle Labrecque;Grand public;Gelsenkirchen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+NP-18295;Noria Perrault;Entreprise;Essen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+NR-18160;Nicolas Rochon;Grand public;Meaux;Île-de-France;France;Centre
+NR-18250;Noémie Robitaille;Entreprise;Castrop-Rauxel;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+NS-18235;Noelle Soucy;Entreprise;Porto;Porto;Portugal;Sud
+NS-18265;Normand Salmons;Grand public;Vienne;Vienne;Autriche;Centre
+NT-18115;Nicholas Tisserand;Petite et moyenne entreprise;Turin;Piémont;Italie;Sud
+NV-18025;Nadine Varieur;Grand public;Brandebourg-sur-la-Havel;Brandebourg;Allemagne;Centre
+NV-18055;Natalie Viens;Grand public;Tarragone;Catalogne;Espagne;Sud
+NV-18130;Nicholas Vincent;Entreprise;Argenteuil;Île-de-France;France;Centre
+OB-18340;Odile Boncoeur;Grand public;Worms;Rhénanie-Palatinat;Allemagne;Centre
+OB-18430;Olivier Bouquin;Grand public;Cambridge;Angleterre;Royaume-Uni;Nord
+OB-18445;Olympia Bélanger;Petite et moyenne entreprise;Bracknell;Angleterre;Royaume-Uni;Nord
+OB-18460;Olympia Blais;Entreprise;Graz;Styrie;Autriche;Centre
+OC-18475;Olympia Cressac;Petite et moyenne entreprise;Velsen;Hollande-Septentrionale;Pays-Bas;Centre
+OD-18415;Olivier Dandonneau;Grand public;Witten;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+OG-18580;Orson Grenier;Entreprise;Birmingham;Angleterre;Royaume-Uni;Nord
+OL-18370;Odette Lambert;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+OL-18400;Ogier Lambert;Grand public;Bradford;Angleterre;Royaume-Uni;Nord
+OL-18490;Ombeline Lessard;Petite et moyenne entreprise;Hambourg;Hambourg;Allemagne;Centre
+OL-18520;Oriel LeBatelier;Grand public;Ercolano;Campanie;Italie;Sud
+OL-18535;Orlène Lussier;Entreprise;Plymouth;Angleterre;Royaume-Uni;Nord
+OL-18550;Ornella Labelle;Grand public;Monza;Lombardie;Italie;Sud
+OM-18325;Océane Metivier;Grand public;Busto Arsizio;Lombardie;Italie;Sud
+OM-18385;Odo Michel;Grand public;Londres;Angleterre;Royaume-Uni;Nord
+OM-18505;Orane Masson;Grand public;Belfort;Bourgogne-Franche-Comté;France;Centre
+OM-18595;Orson Majory;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+OM-18625;Orville Melanson;Entreprise;Bochum;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+OP-18355;Odile Pitre;Entreprise;Ronchin;Nord-Pas-de-Calais-Picardie;France;Centre
+OR-18565;Orèle Ratté;Petite et moyenne entreprise;Livry-Gargan;Île-de-France;France;Centre
+OR-18610;Orson Rochefort;Entreprise;Strasbourg;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+PA-18865;Paulette Allain;Grand public;Nancy;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+PA-19255;Peter Auberjonois;Entreprise;Caen;Normandie;France;Centre
+PB-18715;Pascal Busson;Entreprise;Paris;Île-de-France;France;Centre
+PB-18805;Patrick Bordeleau;Petite et moyenne entreprise;Madrid;Madrid;Espagne;Sud
+PB-19045;Philippine Brodeur;Petite et moyenne entreprise;Klagenfurt;Carinthie;Autriche;Centre
+PB-19105;Pierre-Paul Brunault;Grand public;Apeldoorn;Gueldre;Pays-Bas;Centre
+PB-19195;Pomeroy Bonneville;Petite et moyenne entreprise;Espoo;Uusimaa;Finlande;Nord
+PB-19210;Pomeroy Breton;Entreprise;Mont-Saint-Aignan;Normandie;France;Centre
+PB-19345;Prince Bourget;Entreprise;Linz;Haute-Autriche;Autriche;Centre
+PC-18640;Panxita Charette;Entreprise;Madrid;Madrid;Espagne;Sud
+PC-18820;Patrick Chartier;Grand public;Troisdorf;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+PC-19270;Prosper Couet;Entreprise;Chelles;Île-de-France;France;Centre
+PD-18670;Parfait D'Aoust;Grand public;Berlin;Berlin;Allemagne;Centre
+PD-18850;Paul Doyon;Grand public;Stockholm;Stockholm;Suède;Nord
+PD-18910;Pépin Duffet;Petite et moyenne entreprise;Stolberg;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+PD-19015;Philippe Deblois;Grand public;Margate;Angleterre;Royaume-Uni;Nord
+PD-19120;Pierre-Paul Duranseau;Grand public;Strasbourg;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+PE-18940;Percy Echeverri;Grand public;Versailles;Île-de-France;France;Centre
+PF-18655;Panxita Francoeur;Entreprise;Zamora;Castille-et-León;Espagne;Sud
+PF-18955;Perrine Fecteau;Petite et moyenne entreprise;Angers;Pays de la Loire;France;Centre
+PF-19360;Prince Flamand;Grand public;Fontaine;Auvergne-Rhône-Alpes;France;Centre
+PG-18775;Patrice Grivois;Petite et moyenne entreprise;Puertollano;Castille-La Manche;Espagne;Sud
+PG-19165;Pinabel Gadbois;Grand public;Munich;Bavière;Allemagne;Centre
+PG-19225;Pomeroy Goudreau;Grand public;Duisbourg;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+PG-19285;Prosper Gareau;Grand public;Puertollano;Castille-La Manche;Espagne;Sud
+PG-19315;Prunella Gousse;Grand public;Murcie;Murcie;Espagne;Sud
+PH-18730;Pascal Huot;Grand public;Bilbao;Pays Basque;Espagne;Sud
+PH-19000;Philip Huppé;Petite et moyenne entreprise;Wakefield;Angleterre;Royaume-Uni;Nord
+PJ-18745;Pascaline Jobin;Entreprise;Bolzano;Trentin-Haut-Adige;Italie;Sud
+PL-18790;Patricia Lagacé;Petite et moyenne entreprise;Amiens;Nord-Pas-de-Calais-Picardie;France;Centre
+PL-18880;Paulette LeBatelier;Grand public;Paris;Île-de-France;France;Centre
+PL-18925;Pépin Lagacé;Petite et moyenne entreprise;Nottingham;Angleterre;Royaume-Uni;Nord
+PL-18970;Perrine Lamarre;Petite et moyenne entreprise;Turku;Finland Proper;Finlande;Nord
+PL-19300;Prosper L'Angelier;Grand public;Rome;Latium;Italie;Sud
+PL-19375;Prince Lazure;Grand public;Assen;Drenthe;Pays-Bas;Centre
+PM-19135;Pierre Marchesseault;Petite et moyenne entreprise;Talavera de la Reina;Castille-La Manche;Espagne;Sud
+PM-19180;Pauline Margand;Petite et moyenne entreprise;Arnsberg;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+PM-19240;Pomeroy Moquin;Grand public;Évry;Île-de-France;France;Centre
+PP-18760;Pascaline Proulx;Grand public;Madrid;Madrid;Espagne;Sud
+PP-18895;Paulette Paré;Grand public;Trévise;Vénétie;Italie;Sud
+PP-19060;Philippine Pouchard;Petite et moyenne entreprise;Maidstone;Angleterre;Royaume-Uni;Nord
+PP-19150;Pierre Pelletier;Grand public;Redditch;Angleterre;Royaume-Uni;Nord
+PP-19330;Prunella Patenaude;Grand public;Manchester;Angleterre;Royaume-Uni;Nord
+PQ-18700;Parnella Quenneville;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+PQ-18835;Patrick Quessy;Entreprise;Prato;Toscane;Italie;Sud
+PR-19090;Phillipa Rousseau;Grand public;Aschaffenbourg;Bavière;Allemagne;Centre
+PS-18685;Parfait St-Jean;Petite et moyenne entreprise;Bayeux;Normandie;France;Centre
+PS-19030;Philippe St-Pierre;Entreprise;Southend-on-Sea;Angleterre;Royaume-Uni;Nord
+PV-18985;Peverell Veronneau;Petite et moyenne entreprise;Palaiseau;Île-de-France;France;Centre
+PV-19075;Philippine Vallée;Grand public;Barnsley;Angleterre;Royaume-Uni;Nord
+QA-19435;Quincy Arsenault;Grand public;Esbjerg;Danemark-du-Sud;Danemark;Nord
+QB-19390;Quesnel Blanchard;Grand public;Hastings;Angleterre;Royaume-Uni;Nord
+QC-19405;Quesnel Chrétien;Grand public;Gateshead;Angleterre;Royaume-Uni;Nord
+QD-19450;Quincy Dufour;Grand public;Halle;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+QH-19465;Quincy Huppé;Petite et moyenne entreprise;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+QL-19480;Quincy Lazure;Grand public;Ponferrada;Castille-et-León;Espagne;Sud
+QP-19420;Quesnel Pouchard;Entreprise;Neuilly-sur-Seine;Île-de-France;France;Centre
+RB-19705;Rupert Begin;Petite et moyenne entreprise;Nantes;Pays de la Loire;France;Centre
+RB-19735;Robin Brousse;Grand public;Le Havre;Normandie;France;Centre
+RC-19525;Raoul Chandonnet;Entreprise;Leipzig;Saxe;Allemagne;Centre
+RC-19600;Raymond Chicoine;Grand public;Vienne;Vienne;Autriche;Centre
+RC-19615;Raymond Couture;Grand public;Latina;Latium;Italie;Sud
+RC-19630;Raymond Covillon;Entreprise;Dublin;Dublin;Irlande;Nord
+RC-19795;Roger Courcelle;Petite et moyenne entreprise;Vienne;Vienne;Autriche;Centre
+RC-19855;Romaine Chastain;Entreprise;Murcie;Murcie;Espagne;Sud
+RC-19900;Rosamonde Caouette;Grand public;Naples;Campanie;Italie;Sud
+RC-19915;Rosamonde Cartier;Grand public;Hautmont;Nord-Pas-de-Calais-Picardie;France;Centre
+RC-19930;Rosamonde Cousteau;Grand public;Santander;Cantabrie;Espagne;Sud
+RC-19990;Roy Cinq-Mars;Grand public;Levallois-Perret;Île-de-France;France;Centre
+RC-20020;Renée Charpie;Grand public;Chaville;Île-de-France;France;Centre
+RC-20080;Ruby Cliche;Grand public;Bordeaux;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+RD-19765;Roch Descoteaux;Entreprise;Livingston;Écosse;Royaume-Uni;Nord
+RD-20005;Roy Dufour;Grand public;Utrecht;Utrecht;Pays-Bas;Centre
+RD-20035;Régine Dastous;Petite et moyenne entreprise;Toulouse;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+RD-20140;Rudy Deschamps;Entreprise;Lisbonne;Lisbonne;Portugal;Sud
+RE-19870;Romaine Echeverri;Petite et moyenne entreprise;Helmond;Brabant-Septentrional;Pays-Bas;Centre
+RF-19945;Rosamonde Fecteau;Grand public;Clermont-Ferrand;Auvergne-Rhône-Alpes;France;Centre
+RG-19750;Robin Guilmette;Grand public;Hambourg;Hambourg;Allemagne;Centre
+RG-19810;Roger Givry;Petite et moyenne entreprise;Southend-on-Sea;Angleterre;Royaume-Uni;Nord
+RG-19960;Rosemarie Gagnon;Grand public;Stockton-on-Tees;Angleterre;Royaume-Uni;Nord
+RH-20050;Reine Hébert;Petite et moyenne entreprise;Helmond;Brabant-Septentrional;Pays-Bas;Centre
+RJ-20065;Reine Jalbert;Grand public;Hanovre;Basse-Saxe;Allemagne;Centre
+RL-19495;Rainette Labossière;Grand public;Pampelune;Navarra;Espagne;Sud
+RL-19540;Raoul Lanoie;Entreprise;Alicante;Communauté Valencienne;Espagne;Sud
+RL-19555;Raynald Lapointe;Grand public;Moncalieri;Piémont;Italie;Sud
+RL-19570;Raynald Legault;Grand public;Rochdale;Angleterre;Royaume-Uni;Nord
+RL-19690;Richard Levasseur;Grand public;Zurich;Zurich;Suisse;Centre
+RL-19720;Robert Lejeune;Grand public;Épinal;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+RL-19840;Romain Lapresse;Grand public;Enschede;Overijssel;Pays-Bas;Centre
+RN-19585;Raynald Noël;Grand public;Espoo;Uusimaa;Finlande;Nord
+RN-19645;Raymond Noël;Entreprise;Grasse;Provence-Alpes-Côte d'Azur;France;Centre
+RN-20095;Ruby Narcisse;Grand public;Basildon;Angleterre;Royaume-Uni;Nord
+RP-19510;Rainette Paimboeuf;Petite et moyenne entreprise;Southend-on-Sea;Angleterre;Royaume-Uni;Nord
+RP-19675;Rémy Pouchard;Petite et moyenne entreprise;Albertville;Auvergne-Rhône-Alpes;France;Centre
+RP-19825;Roland Pouchard;Grand public;Aix-la-Chapelle;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+RP-20155;Rudy Parmentier;Petite et moyenne entreprise;Acireale;Sicile;Italie;Sud
+RQ-19885;Romaine Quiron;Entreprise;Huddersfield;Angleterre;Royaume-Uni;Nord
+RR-19660;Raymond Ruest;Petite et moyenne entreprise;Morley;Angleterre;Royaume-Uni;Nord
+RR-19780;Roch Robitaille;Grand public;Brandebourg-sur-la-Havel;Brandebourg;Allemagne;Centre
+RS-20110;Ruby Sacré;Grand public;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+RT-19975;Roux Tanguay;Entreprise;Espoo;Uusimaa;Finlande;Nord
+RT-20125;Ruby Tachel;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+RT-20170;Rudy Trépanier;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+SA-20605;Sophie Angélil;Grand public;Vitry-sur-Seine;Île-de-France;France;Centre
+SB-20185;Sabine Bureau;Grand public;Pistoia;Toscane;Italie;Sud
+SB-20290;Scott Brousseau;Entreprise;Weston-super-Mare;Angleterre;Royaume-Uni;Nord
+SB-20470;Samuel Bonenfant;Grand public;Helsinki;Uusimaa;Finlande;Nord
+SB-20485;Samuel Brisette;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+SB-20620;Sophie Batard;Entreprise;Cerignola;Pouilles;Italie;Sud
+SB-20635;Sophie Bonsaint;Entreprise;Nuremberg;Bavière;Allemagne;Centre
+SB-20695;Stéphanie Beauchemin;Entreprise;Garches;Île-de-France;France;Centre
+SC-20200;Sacha Charbonneau;Grand public;Palerme;Sicile;Italie;Sud
+SC-20770;Suzette Chenard;Entreprise;Bedford;Angleterre;Royaume-Uni;Nord
+SD-20260;Savinien Dubeau;Entreprise;Foligno;Ombrie;Italie;Sud
+SD-20335;Seny Deniger;Grand public;Vienne;Vienne;Autriche;Centre
+SD-20380;Serge Desrosiers;Grand public;Pouzzoles;Campanie;Italie;Sud
+SD-20500;Solaine Davignon;Grand public;Mont-de-Marsan;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+SD-20515;Solaine Durand;Petite et moyenne entreprise;Saint-Chamond;Auvergne-Rhône-Alpes;France;Centre
+SD-20650;Soren De La Vergne;Entreprise;Madrid;Madrid;Espagne;Sud
+SÉ-20575;Sylviane Édouard;Grand public;Drancy;Île-de-France;France;Centre
+SG-20275;Savinien Girard;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+SG-20350;Simon Gaillard;Petite et moyenne entreprise;Pessac;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+SG-20395;Serge Gilbert;Grand public;Munich;Bavière;Allemagne;Centre
+SG-20425;Simone Gadbois;Petite et moyenne entreprise;Londres;Angleterre;Royaume-Uni;Nord
+SG-20545;Solveig Giroux;Entreprise;Copenhague;Hovedstaden;Danemark;Nord
+SH-20305;Sylvain Harquin;Grand public;Benidorm;Communauté Valencienne;Espagne;Sud
+SH-20440;Simone Henrichon;Entreprise;Londres;Angleterre;Royaume-Uni;Nord
+SH-20560;Solveig Hervé;Petite et moyenne entreprise;Glasgow;Écosse;Royaume-Uni;Nord
+SJ-20530;Solaine Jacques;Grand public;Berlin;Berlin;Allemagne;Centre
+SJ-20785;Sydney Jardin;Grand public;Antony;Île-de-France;France;Centre
+SL-20215;Sarah Leclair;Grand public;Zurich;Zurich;Suisse;Centre
+SL-20665;Stéphane Leblanc;Petite et moyenne entreprise;Bréda;Brabant-Septentrional;Pays-Bas;Centre
+SL-20710;Stéphanie Lauzier;Petite et moyenne entreprise;Anvers;Anvers;Belgique;Centre
+SL-20800;Sydney Lapresse;Grand public;Cergy;Île-de-France;France;Centre
+SM-20455;Simone Masson;Grand public;Poole;Angleterre;Royaume-Uni;Nord
+SP-20590;Sylviane Pinneau;Grand public;Palaiseau;Île-de-France;France;Centre
+SP-20725;Susanne Pomerleau;Grand public;Cerignola;Pouilles;Italie;Sud
+SQ-20740;Susanne Quessy;Petite et moyenne entreprise;Madrid;Madrid;Espagne;Sud
+SQ-20755;Susanne Quirion;Entreprise;Erfurt;Thuringe;Allemagne;Centre
+SR-20365;Simon Riquier;Grand public;Reus;Catalogne;Espagne;Sud
+SR-20410;Sidney Routhier;Grand public;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+SS-20680;Stéphane Sacré;Petite et moyenne entreprise;Linz;Haute-Autriche;Autriche;Centre
+ST-20230;Sarah Théberge;Entreprise;Burnley;Angleterre;Royaume-Uni;Nord
+SV-20245;Saturnin Viens;Grand public;Chartres;Centre-Val de Loire;France;Centre
+SV-20320;Sébastien Viens;Petite et moyenne entreprise;Stockholm;Stockholm;Suède;Nord
+TA-20815;Tanguy Asselin;Entreprise;Issy-les-Moulineaux;Île-de-France;France;Centre
+TA-20860;Téa Auberjonois;Entreprise;Birmingham;Angleterre;Royaume-Uni;Nord
+TA-21115;Timothée Arsenault;Entreprise;Istres;Provence-Alpes-Côte d'Azur;France;Centre
+TA-21175;Trinité Arpin;Entreprise;Taverny;Île-de-France;France;Centre
+TB-20980;Théophile Bonneville;Entreprise;Saint-Denis;Île-de-France;France;Centre
+TB-21085;Thomas Baril;Grand public;Narbonne;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+TB-21280;Turner Bourgeau;Grand public;Sonneberg;Thuringe;Allemagne;Centre
+TC-20890;Tereza Chevrette;Entreprise;Watford;Angleterre;Royaume-Uni;Nord
+TC-20920;Tom Chouinard;Grand public;Heilbronn;Bade-Wurtemberg;Allemagne;Centre
+TC-20950;Théodore Charpie;Entreprise;Bad Waldsee;Bade-Wurtemberg;Allemagne;Centre
+TC-21100;Tilly Chauvet;Grand public;Saint-Denis;Île-de-France;France;Centre
+TC-21205;Tristan Charron;Entreprise;Troisdorf;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+TC-21265;Troy Chandonnet;Entreprise;Londres;Angleterre;Royaume-Uni;Nord
+TD-15235;Thierry D'hers;Grand public;Vérone;Vénétie;Italie;Sud
+TD-20845;Tancrède Dumont;Grand public;Florence;Toscane;Italie;Sud
+TD-20935;Tom Duval;Grand public;Sabadell;Catalogne;Espagne;Sud
+TD-21070;Thierry Dumont;Grand public;Tourcoing;Nord-Pas-de-Calais-Picardie;France;Centre
+TG-20830;Tanguy Goddu;Grand public;Newcastle-upon-Tyne;Angleterre;Royaume-Uni;Nord
+TL-20875;Téa Latourelle;Grand public;Hagen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+TL-20905;Tereza Lizotte;Grand public;Saint-Nazaire;Pays de la Loire;France;Centre
+TL-20965;Théodore Laforest;Entreprise;Gloucester;Angleterre;Royaume-Uni;Nord
+TL-20995;Théophile Labelle;Grand public;Irún;Pays Basque;Espagne;Sud
+TL-21220;Tristan Lalonde;Grand public;Stuttgart;Bade-Wurtemberg;Allemagne;Centre
+TM-21145;Toussaint Mailhot;Entreprise;Loos;Nord-Pas-de-Calais-Picardie;France;Centre
+TM-21235;Tristan Mazuret;Entreprise;Vantaa;Uusimaa;Finlande;Nord
+TP-21010;Thérèse Paquin;Grand public;Berlin;Berlin;Allemagne;Centre
+TP-21025;Thérèse Provencher;Petite et moyenne entreprise;Blackpool;Angleterre;Royaume-Uni;Nord
+TP-21055;Thibaut Pariseau;Grand public;Bury;Angleterre;Royaume-Uni;Nord
+TP-21250;Tristan Perrault;Grand public;Bisceglie;Pouilles;Italie;Sud
+TR-21190;Trinité Ratté;Petite et moyenne entreprise;Assen;Drenthe;Pays-Bas;Centre
+TS-21040;Thérèse Sylvain;Petite et moyenne entreprise;Modica;Sicile;Italie;Sud
+TT-21160;Toussaint Théberge;Entreprise;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+TV-21130;Timothée Veronneau;Grand public;Toulouse;Languedoc-Roussillon-Midi-Pyrénées;France;Centre
+VA-21460;Verney Aubé;Petite et moyenne entreprise;Valence;Communauté Valencienne;Espagne;Sud
+VA-21535;Verrill Abril;Petite et moyenne entreprise;Rome;Latium;Italie;Sud
+VB-21295;Valentin Bériault;Grand public;Talence;Aquitaine-Limousin-Poitou-Charentes;France;Centre
+VB-21310;Valentin Briard;Grand public;Saint-Quentin;Nord-Pas-de-Calais-Picardie;France;Centre
+VB-21445;Veronica Bergeron;Entreprise;Londres;Angleterre;Royaume-Uni;Nord
+VB-21475;Verney Bordeleau;Petite et moyenne entreprise;Sagonte;Communauté Valencienne;Espagne;Sud
+VB-21610;Villette Binet;Grand public;Hagen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+VB-21625;Villette Bordeaux;Grand public;Bagnolet;Île-de-France;France;Centre
+VC-21355;Vallis Cinq-Mars;Entreprise;Milan;Lombardie;Italie;Sud
+VC-21490;Vernon Charron;Grand public;Viersen;Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+VC-21550;Verrill Carignan;Petite et moyenne entreprise;Cheltenham;Angleterre;Royaume-Uni;Nord
+VC-21640;Vincent Charpie;Grand public;Stockholm;Stockholm;Suède;Nord
+VC-21655;Vincent Clavette;Grand public;Glasgow;Écosse;Royaume-Uni;Nord
+VC-21670;Virginie Charpentier;Grand public;Bognor Regis;Angleterre;Royaume-Uni;Nord
+VD-21370;Vallis Duval;Entreprise;Vienne;Vienne;Autriche;Centre
+VF-21385;Vallis Frappier;Petite et moyenne entreprise;Brême;Brême;Allemagne;Centre
+VF-21685;Virginie Fouquet;Petite et moyenne entreprise;Marseille;Provence-Alpes-Côte d'Azur;France;Centre
+VG-21400;Vallis Grivois;Grand public;Amersfoort;Utrecht;Pays-Bas;Centre
+VH-21700;Virginie Hughes;Petite et moyenne entreprise;Valence;Communauté Valencienne;Espagne;Sud
+VL-21415;Vallis Lafrenière;Grand public;Middlesbrough;Angleterre;Royaume-Uni;Nord
+VL-21430;Vartan LeBatelier;Entreprise;Fribourg-en-Brisgau;Bade-Wurtemberg;Allemagne;Centre
+VL-21520;Véronique Leclerc;Grand public;Parla;Madrid;Espagne;Sud
+VL-21730;Vivienne Lespérance;Petite et moyenne entreprise;Barcelone;Catalogne;Espagne;Sud
+VM-21325;Valentin Morin;Grand public;Norwich;Angleterre;Royaume-Uni;Nord
+VM-21565;Verrill Migneault;Entreprise;Bâle;Bâle-Ville;Suisse;Centre
+VP-21340;Valentine Perrault;Grand public;Shrewsbury;Angleterre;Royaume-Uni;Nord
+VP-21505;Vernon Poisson;Grand public;Toul;Alsace-Champagne-Ardenne-Lorraine;France;Centre
+VP-21595;Vicky Poirier;Grand public;Madrid;Madrid;Espagne;Sud
+VS-21580;Verrill Sansouci;Grand public;Mayence;Rhénanie-Palatinat;Allemagne;Centre
+VT-21715;Virginie Tanguay;Petite et moyenne entreprise;Grenoble;Auvergne-Rhône-Alpes;France;Centre
+WC-21745;Wenceslas Croteau;Entreprise;Madrid;Madrid;Espagne;Sud
+WL-21775;William Leclair;Entreprise;Palma de Majorque;Îles Baléares;Espagne;Sud
+WS-21760;Willy St-Jacques;Entreprise;Vienne;Vienne;Autriche;Centre
+WV-21790;William Vadeboncoeur;Grand public;Bergen;Hordaland;Norvège;Nord
+XB-21805;Xarles Beauchemin;Entreprise;Wetter (Ruhr);Rhénanie-du-Nord-Westphalie;Allemagne;Centre
+XD-21820;Xarles Devost;Grand public;Boulogne-Billancourt;Île-de-France;France;Centre
+XP-21835;Xarles Pelletier;Grand public;Karlsruhe;Bade-Wurtemberg;Allemagne;Centre
+XR-21850;Xavierre Racine;Grand public;Tarente;Pouilles;Italie;Sud
+YF-21880;Yvette Frappier;Entreprise;Boulogne-Billancourt;Île-de-France;France;Centre
+YJ-21895;Yvon Joly;Entreprise;Burgos;Castille-et-León;Espagne;Sud
+YO-21865;Yves Ouellet;Grand public;Leipzig;Saxe;Allemagne;Centre
+ZA-21925;Zara Aucoin;Grand public;Berlin;Berlin;Allemagne;Centre
+ZL-21910;Zacharie Lachapelle;Grand public;Lisbonne;Lisbonne;Portugal;Sud
